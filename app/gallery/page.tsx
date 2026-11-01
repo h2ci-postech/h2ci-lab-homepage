@@ -78,6 +78,7 @@ const CAPTIONS: Record<string, ReactNode> = {
       from UC Irvine visit the lab! Thank you for the great conversations and lovely gifts 🎁
     </>
   ),
+  "20261030": "H2CI Lab was selected as a Healthy Research Lab and received the Excellence Award! 🏆",
   "2026_CSCW": (
     <>
       The H2CI Lab attended{" "}
