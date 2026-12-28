@@ -193,7 +193,22 @@ export default function HomePage() {
                   <h4 className="font-bold text-stone-900 text-base leading-snug mb-2">
                     {pub.title}
                   </h4>
-                  <p className="text-stone-500 text-sm mb-2">{pub.authors}</p>
+                  <p className="text-stone-500 text-sm mb-2">
+                    {pub.authors.split(", ").map((author, i, arr) => {
+                      const isCorresponding = author.endsWith("*");
+                      const name = isCorresponding ? author.slice(0, -1) : author;
+                      const isEJ = name === "Eunkyung Jo";
+                      return (
+                        <span key={i}>
+                          {isEJ
+                            ? <span className="text-stone-900 underline underline-offset-2">{name}</span>
+                            : name}
+                          {isCorresponding && <sup>*</sup>}
+                          {i < arr.length - 1 ? ", " : ""}
+                        </span>
+                      );
+                    })}
+                  </p>
                   <p className="text-sm italic font-medium text-stone-700">{pub.venue}</p>
                 </CardTag>
               );

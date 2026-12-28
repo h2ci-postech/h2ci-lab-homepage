@@ -79,6 +79,21 @@ const CAPTIONS: Record<string, ReactNode> = {
     </>
   ),
   "20261030": "H2CI Lab was selected as a Healthy Research Lab and received the Excellence Award! 🏆",
+  "20261125": (
+    <>
+      Wonderful to have{" "}
+      <a
+        href="https://nursing.catholic.ac.kr/nursing/research/DFHN2.do?mode=view&proSeq=1286"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="underline hover:text-stone-600"
+      >
+        Prof. Hyunjoo Na
+      </a>{" "}
+      and her lab visit! Great conversations and a lovely time 🤝
+    </>
+  ),
+  "20261223": "Eugene came back to celebrate the ReScene CHI 2027 paper acceptance with a dinner! 🎉",
   "2026_CSCW": (
     <>
       The H2CI Lab attended{" "}
