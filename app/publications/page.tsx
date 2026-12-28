@@ -66,14 +66,20 @@ export default function PublicationsPage() {
 
                         {/* Authors */}
                         <p className="text-stone-500 text-sm mb-2">
-                          {pub.authors.split(", ").map((author, i, arr) => (
-                            <span key={i}>
-                              {author === "Eunkyung Jo"
-                                ? <span className="text-stone-900 underline underline-offset-2">{author}</span>
-                                : author}
-                              {i < arr.length - 1 ? ", " : ""}
-                            </span>
-                          ))}
+                          {pub.authors.split(", ").map((author, i, arr) => {
+                            const isCorresponding = author.endsWith("*");
+                            const name = isCorresponding ? author.slice(0, -1) : author;
+                            const isEJ = name === "Eunkyung Jo";
+                            return (
+                              <span key={i}>
+                                {isEJ
+                                  ? <span className="text-stone-900 underline underline-offset-2">{name}</span>
+                                  : name}
+                                {isCorresponding && <sup>*</sup>}
+                                {i < arr.length - 1 ? ", " : ""}
+                              </span>
+                            );
+                          })}
                         </p>
 
                         {/* Venue */}

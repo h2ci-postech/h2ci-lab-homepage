@@ -157,6 +157,36 @@ export interface Publication {
 
 export const PUBLICATIONS: Publication[] = [
   {
+    id: "pub-chi2027-rescene",
+    title: "ReScene: AI-Mediated Proactive Resurfacing of Everyday Experiences",
+    authors: "Eugene Choi, Seokhyeon Park, Soohyun Lee, Yumin Song, Jinwook Seo*, Eunkyung Jo*",
+    venue: "CHI 2027",
+    venueShort: "CHI 2027",
+    year: 2027,
+    type: "conference",
+    tags: ["AI", "Memory", "Everyday Computing"],
+  },
+  {
+    id: "pub-chi2027-ownership",
+    title: "Exploring Developers' Psychological Ownership and Meaningful Work in an Agentic Coding Workflow with Redundant Tasks",
+    authors: "Jiha Kim, Suwon Yoon, Donghyeon Kang, Eunkyung Jo*, Inseok Hwang*",
+    venue: "CHI 2027",
+    venueShort: "CHI 2027",
+    year: 2027,
+    type: "conference",
+    tags: ["AI", "Developer Tools", "Agentic AI"],
+  },
+  {
+    id: "pub-chi2027-menopause",
+    title: "Managing Menopause and Andropause Together: Midlife Couples' Collaborative Health Practices and Technology Needs",
+    authors: "Juseung Lee, Eunkyung Jo, Xi Lu",
+    venue: "CHI 2027",
+    venueShort: "CHI 2027",
+    year: 2027,
+    type: "conference",
+    tags: ["Health", "Couples", "Aging"],
+  },
+  {
     id: "pub-chi2025",
     title:
       "Understanding Public Agencies' Expectations and Realities of AI-Driven Chatbots for Public Health Monitoring",
@@ -337,6 +367,20 @@ export interface NewsItem {
 
 export const NEWS: NewsItem[] = [
   {
+    id: "news-dec2026-khidi",
+    date: "2026-12",
+    category: "misc",
+    title: "💰 External funding from KHIDI!",
+    content: "Our proposal on RAG/LLM-based clinical decision support tools for Child Development has been accepted for funding from Korea Health Industry Development Institute (KHIDI) with Sangwoo Lee (PI) and 9 Co-PIs including Dr. Jo.",
+  },
+  {
+    id: "news-dec2026-chi2027",
+    date: "2026-12",
+    category: "paper",
+    title: "🎉 Three papers accepted to CHI 2027!",
+    content: "Three papers from H2CI Lab have been accepted to ACM CHI 2027. Congratulations to all authors!",
+  },
+  {
     id: "news-jul2026-join",
     date: "2026-07",
     category: "join",
@@ -463,8 +507,8 @@ export const RESEARCH_AREAS = [
       {
         type: "student",
         label: "Student Research",
-        title: "Micro-Bridges for Socially Isolated Youth",
-        desc: "Combining low-effort technical interventions with mixed-methods analysis of extreme online discourse, this research works to safely transition reclusive and socially isolated youth into healthier support networks. This effort ranges from NLP-driven insights into how marginalized individuals express themselves in anonymous spaces to privacy-preserving check-in widgets that foster daily micro-connections.",
+        title: "Understanding Online Community for Socially Withdrawn Young Adults",
+        desc: "People experiencing prolonged social withdrawal often remain outside formal support systems and are rarely represented in their own words. We study what forms of support members exchange and what challenges they disclose in an anonymous online community, showing how lived experiences of withdrawal unfold across everyday care, distress, and contested belonging.",
         nickname: null,
         venue: null,
         link: null,
@@ -498,8 +542,8 @@ export const RESEARCH_AREAS = [
       {
         type: "student",
         label: "Student Research",
-        title: "Digital Wellbeing Intervention",
-        desc: "Exploring self-control technologies that help people stay in charge of their own screen time. With a focus on infinite scrolling environments like short-form video, we investigate how to preserve human autonomy and prevent mindless scrolling through thoughtful technical interventions.",
+        title: "Personalized Recommendation of Digital Self-Control Tools",
+        desc: "Exploring how people can stay in charge of their short-form video use. Many digital self-control tools are available, yet finding one that fits how people actually watch can be surprisingly hard. Our system lets users experience interventions inside a simulated feed, so they can reflect on their habits and plan the control they want.",
         nickname: null,
         venue: null,
         link: null,
