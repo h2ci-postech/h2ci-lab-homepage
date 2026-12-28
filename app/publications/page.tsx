@@ -32,7 +32,14 @@ export default function PublicationsPage() {
               <div key={year}>
                 {/* Year heading */}
                 <div className="mb-6">
-                  <h2 className="text-3xl font-extrabold text-stone-900 mb-2">{year}</h2>
+                  <div className="flex items-end justify-between mb-2">
+                    <h2 className="text-3xl font-extrabold text-stone-900">{year}</h2>
+                    {year === years[0] && (
+                      <p className="text-xs text-stone-400">
+                        <sup>*</sup>: the corresponding author(s) if not last
+                      </p>
+                    )}
+                  </div>
                   <div className="h-px bg-stone-200" />
                 </div>
 
